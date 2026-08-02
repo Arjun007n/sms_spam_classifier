@@ -1,0 +1,53 @@
+{
+  "best_model": "Linear SVM",
+  "results": {
+    "Multinomial Naive Bayes": {
+      "accuracy": 0.9865470852017937,
+      "precision": 0.9855072463768116,
+      "recall": 0.912751677852349,
+      "f1": 0.9477351916376306,
+      "confusion_matrix": [
+        [
+          964,
+          2
+        ],
+        [
+          13,
+          136
+        ]
+      ]
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9901345291479821,
+      "precision": 0.9791666666666666,
+      "recall": 0.9463087248322147,
+      "f1": 0.962457337883959,
+      "confusion_matrix": [
+        [
+          963,
+          3
+        ],
+        [
+          8,
+          141
+        ]
+      ]
+    },
+    "Linear SVM": {
+      "accuracy": 0.9928251121076234,
+      "precision": 0.993006993006993,
+      "recall": 0.9530201342281879,
+      "f1": 0.9726027397260274,
+      "confusion_matrix": [
+        [
+          965,
+          1
+        ],
+        [
+          7,
+          142
+        ]
+      ]
+    }
+  }
+}
